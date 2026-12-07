@@ -1,0 +1,38 @@
+original_name;russian_name;role
+Marital status;Семейное положение;признак
+Application mode;Способ поступления;признак
+Application order;Порядок выбора программы;признак
+Course;Образовательная программа;признак
+Daytime/evening attendance;Дневная или вечерняя форма;признак
+Previous qualification;Предыдущее образование;признак
+Previous qualification (grade);Оценка предыдущего образования;признак
+Nacionality;Гражданство;признак
+Mother's qualification;Образование матери;признак
+Father's qualification;Образование отца;признак
+Mother's occupation;Профессия матери;признак
+Father's occupation;Профессия отца;признак
+Admission grade;Вступительный балл;признак
+Displaced;Переезд для обучения;признак
+Educational special needs;Особые образовательные потребности;признак
+Debtor;Наличие задолженности;признак
+Tuition fees up to date;Своевременная оплата обучения;признак
+Gender;Пол;признак
+Scholarship holder;Получение стипендии;признак
+Age at enrollment;Возраст при поступлении;признак
+International;Иностранный студент;признак
+Curricular units 1st sem (credited);Зачтено дисциплин в первом семестре;признак
+Curricular units 1st sem (enrolled);Записано дисциплин в первом семестре;признак
+Curricular units 1st sem (evaluations);Оцениваний в первом семестре;признак
+Curricular units 1st sem (approved);Успешно завершено дисциплин в первом семестре;признак
+Curricular units 1st sem (grade);Средняя оценка в первом семестре;признак
+Curricular units 1st sem (without evaluations);Дисциплины без оценивания в первом семестре;признак
+Curricular units 2nd sem (credited);Зачтено дисциплин во втором семестре;признак
+Curricular units 2nd sem (enrolled);Записано дисциплин во втором семестре;признак
+Curricular units 2nd sem (evaluations);Оцениваний во втором семестре;признак
+Curricular units 2nd sem (approved);Успешно завершено дисциплин во втором семестре;признак
+Curricular units 2nd sem (grade);Средняя оценка во втором семестре;признак
+Curricular units 2nd sem (without evaluations);Дисциплины без оценивания во втором семестре;признак
+Unemployment rate;Уровень безработицы;признак
+Inflation rate;Уровень инфляции;признак
+GDP;Валовой внутренний продукт;признак
+Target;Итог обучения;целевая переменная

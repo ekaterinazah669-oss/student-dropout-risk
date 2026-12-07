@@ -1,0 +1,370 @@
+{
+  "experiment": "Прогнозирование риска отчисления студентов",
+  "seed": 42,
+  "source_file": "uci_students.zip",
+  "instances": 4424,
+  "features": 36,
+  "feature_names": [
+    "Marital status",
+    "Application mode",
+    "Application order",
+    "Course",
+    "Daytime/evening attendance",
+    "Previous qualification",
+    "Previous qualification (grade)",
+    "Nacionality",
+    "Mother's qualification",
+    "Father's qualification",
+    "Mother's occupation",
+    "Father's occupation",
+    "Admission grade",
+    "Displaced",
+    "Educational special needs",
+    "Debtor",
+    "Tuition fees up to date",
+    "Gender",
+    "Scholarship holder",
+    "Age at enrollment",
+    "International",
+    "Curricular units 1st sem (credited)",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (without evaluations)",
+    "Curricular units 2nd sem (credited)",
+    "Curricular units 2nd sem (enrolled)",
+    "Curricular units 2nd sem (evaluations)",
+    "Curricular units 2nd sem (approved)",
+    "Curricular units 2nd sem (grade)",
+    "Curricular units 2nd sem (without evaluations)",
+    "Unemployment rate",
+    "Inflation rate",
+    "GDP"
+  ],
+  "classes": {
+    "Dropout": 1421,
+    "Enrolled": 794,
+    "Graduate": 2209
+  },
+  "splits": {
+    "train": 3097,
+    "validation": 663,
+    "test": 664
+  },
+  "models": {
+    "Линейная softmax-модель": {
+      "train": {
+        "accuracy": 0.7730061349693251,
+        "macro_f1": 0.6897443186512797,
+        "dropout_recall": 0.771859296482412,
+        "log_loss": 0.5587211535629085,
+        "confusion_matrix": [
+          [
+            768,
+            86,
+            141
+          ],
+          [
+            120,
+            187,
+            249
+          ],
+          [
+            46,
+            61,
+            1439
+          ]
+        ],
+        "per_class": {
+          "Dropout": {
+            "precision": 0.8222698072805139,
+            "recall": 0.771859296482412,
+            "f1": 0.796267496111975,
+            "support": 995
+          },
+          "Enrolled": {
+            "precision": 0.5598802395209581,
+            "recall": 0.3363309352517986,
+            "f1": 0.4202247191011236,
+            "support": 556
+          },
+          "Graduate": {
+            "precision": 0.7867687260798251,
+            "recall": 0.9307891332470892,
+            "f1": 0.8527407407407407,
+            "support": 1546
+          }
+        }
+      },
+      "validation": {
+        "accuracy": 0.7616892911010558,
+        "macro_f1": 0.6692182359321911,
+        "dropout_recall": 0.7511737089201878,
+        "log_loss": 0.6012524945603394,
+        "confusion_matrix": [
+          [
+            160,
+            22,
+            31
+          ],
+          [
+            32,
+            36,
+            51
+          ],
+          [
+            7,
+            15,
+            309
+          ]
+        ],
+        "per_class": {
+          "Dropout": {
+            "precision": 0.8040201005025126,
+            "recall": 0.7511737089201878,
+            "f1": 0.7766990291262136,
+            "support": 213
+          },
+          "Enrolled": {
+            "precision": 0.4931506849315068,
+            "recall": 0.3025210084033613,
+            "f1": 0.37499999999999994,
+            "support": 119
+          },
+          "Graduate": {
+            "precision": 0.7902813299232737,
+            "recall": 0.9335347432024169,
+            "f1": 0.85595567867036,
+            "support": 331
+          }
+        }
+      },
+      "test": {
+        "accuracy": 0.7650602409638554,
+        "macro_f1": 0.6621169887494642,
+        "dropout_recall": 0.812206572769953,
+        "log_loss": 0.543639271001537,
+        "confusion_matrix": [
+          [
+            173,
+            18,
+            22
+          ],
+          [
+            32,
+            30,
+            57
+          ],
+          [
+            11,
+            16,
+            305
+          ]
+        ],
+        "per_class": {
+          "Dropout": {
+            "precision": 0.8009259259259259,
+            "recall": 0.812206572769953,
+            "f1": 0.8065268065268064,
+            "support": 213
+          },
+          "Enrolled": {
+            "precision": 0.46875,
+            "recall": 0.25210084033613445,
+            "f1": 0.32786885245901637,
+            "support": 119
+          },
+          "Graduate": {
+            "precision": 0.7942708333333334,
+            "recall": 0.9186746987951807,
+            "f1": 0.8519553072625697,
+            "support": 332
+          }
+        }
+      },
+      "epochs_completed": 260
+    },
+    "Нейронная сеть 36-64-32-3": {
+      "train": {
+        "accuracy": 0.8111075234097513,
+        "macro_f1": 0.7442106909103648,
+        "dropout_recall": 0.8231155778894472,
+        "log_loss": 0.46657740237906914,
+        "confusion_matrix": [
+          [
+            819,
+            58,
+            118
+          ],
+          [
+            100,
+            234,
+            222
+          ],
+          [
+            34,
+            53,
+            1459
+          ]
+        ],
+        "per_class": {
+          "Dropout": {
+            "precision": 0.8593913955928646,
+            "recall": 0.8231155778894472,
+            "f1": 0.8408624229979467,
+            "support": 995
+          },
+          "Enrolled": {
+            "precision": 0.6782608695652174,
+            "recall": 0.420863309352518,
+            "f1": 0.5194228634850167,
+            "support": 556
+          },
+          "Graduate": {
+            "precision": 0.81100611450806,
+            "recall": 0.94372574385511,
+            "f1": 0.8723467862481316,
+            "support": 1546
+          }
+        }
+      },
+      "validation": {
+        "accuracy": 0.7541478129713424,
+        "macro_f1": 0.6585547608423075,
+        "dropout_recall": 0.7605633802816901,
+        "log_loss": 0.6227040774294277,
+        "confusion_matrix": [
+          [
+            162,
+            20,
+            31
+          ],
+          [
+            30,
+            33,
+            56
+          ],
+          [
+            7,
+            19,
+            305
+          ]
+        ],
+        "per_class": {
+          "Dropout": {
+            "precision": 0.8140703517587939,
+            "recall": 0.7605633802816901,
+            "f1": 0.7864077669902911,
+            "support": 213
+          },
+          "Enrolled": {
+            "precision": 0.4583333333333333,
+            "recall": 0.2773109243697479,
+            "f1": 0.34554973821989526,
+            "support": 119
+          },
+          "Graduate": {
+            "precision": 0.7780612244897959,
+            "recall": 0.9214501510574018,
+            "f1": 0.8437067773167359,
+            "support": 331
+          }
+        }
+      },
+      "test": {
+        "accuracy": 0.766566265060241,
+        "macro_f1": 0.6685923978529961,
+        "dropout_recall": 0.7934272300469484,
+        "log_loss": 0.5530361508013585,
+        "confusion_matrix": [
+          [
+            169,
+            21,
+            23
+          ],
+          [
+            32,
+            33,
+            54
+          ],
+          [
+            11,
+            14,
+            307
+          ]
+        ],
+        "per_class": {
+          "Dropout": {
+            "precision": 0.7971698113207547,
+            "recall": 0.7934272300469484,
+            "f1": 0.7952941176470589,
+            "support": 213
+          },
+          "Enrolled": {
+            "precision": 0.4852941176470588,
+            "recall": 0.2773109243697479,
+            "f1": 0.35294117647058826,
+            "support": 119
+          },
+          "Graduate": {
+            "precision": 0.7994791666666666,
+            "recall": 0.9246987951807228,
+            "f1": 0.8575418994413407,
+            "support": 332
+          }
+        }
+      },
+      "epochs_completed": 53
+    }
+  },
+  "cross_validation": {
+    "Линейная softmax-модель": {
+      "folds": [
+        {
+          "fold": 1,
+          "accuracy": 0.7676151761517616,
+          "macro_f1": 0.6876436822931646
+        },
+        {
+          "fold": 2,
+          "accuracy": 0.7688135593220339,
+          "macro_f1": 0.6807536413119709
+        },
+        {
+          "fold": 3,
+          "accuracy": 0.7562797012898846,
+          "macro_f1": 0.6582537159874238
+        }
+      ],
+      "accuracy_mean": 0.7642361455878933,
+      "accuracy_std": 0.006916486460348531,
+      "macro_f1_mean": 0.6755503465308531,
+      "macro_f1_std": 0.015370368808117511
+    },
+    "Нейронная сеть 36-64-32-3": {
+      "folds": [
+        {
+          "fold": 1,
+          "accuracy": 0.7533875338753387,
+          "macro_f1": 0.668158712387025
+        },
+        {
+          "fold": 2,
+          "accuracy": 0.76,
+          "macro_f1": 0.6763688190128004
+        },
+        {
+          "fold": 3,
+          "accuracy": 0.7535641547861507,
+          "macro_f1": 0.6612025729471999
+        }
+      ],
+      "accuracy_mean": 0.7556505628871631,
+      "accuracy_std": 0.003767758104685863,
+      "macro_f1_mean": 0.6685767014490084,
+      "macro_f1_std": 0.007591758101555896
+    }
+  },
+  "training_seconds": 8.125784000003478
+}
