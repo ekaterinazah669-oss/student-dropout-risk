@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "sha256": {
+    "class_distribution.png": "5ccbd6aa28ff55ad5bfcb1251bc4a08fd7f795a1f2fe6f7eb508926a45c09f18",
+    "confusion_matrix_mlp.png": "3753dc5233429974362ec31789795e2062fd7332f1c2e509a3ae890b845f6561",
+    "dataset_profile.json": "8123c87a1b880ea663537bfa1455e4b8d32992badd1e614ee1db603f4bd8aacb",
+    "experiment_results.json": "39106366548a37c816d2e83f3d4ec864763001928bef672a337b1e15e59b7cb3",
+    "model1_numeric_linear.npz": "41dfcee92ae2c2ec34a57adbd616682e6b49848bfc94d099d4bc21a954eba19e",
+    "model2_numeric_mlp.npz": "138e4bc0a860d0b6edc8948aea1cb805d58ef38c407b41ee065ec1ea4f046ecb",
+    "model3_onehot_linear.npz": "29ac0459dcb519c3b2b4133a2ffcf13f9d5ad411d6b3e6e05f375dd138f0b9c9",
+    "model4_onehot_mlp.npz": "1e23f01fe5e140198874030aa50766486bfb4c1b47f3c80aaf097636935d5d43",
+    "model_comparison.png": "abec7d9f9bb28a13d5171c7cce868c1ac697592a7b47f07f3c58185fe42e2bc1",
+    "numeric_linear_history.json": "501094aa5a38d17508782c6bf91b3e7df14c9fdfb2adfac2503f8a6694d190d7",
+    "numeric_mlp_history.json": "2651229b9218b498636c03373ae9567b25ea39bdaa302d2fbfcbdaa0c42ffa08",
+    "onehot_linear_history.json": "4ee425b48b72fceaeda5a766f157ea32b3bd59d8415730c04c606abd9155e822",
+    "onehot_mlp_history.json": "deb6b7031f2757df046bced0daba197b7a89f7c6968293349dce4a8df28b7eae",
+    "split_indices.json": "e84b9f6084faf29e16b51117002b25543b890f9560b390ac4c371255d901b189",
+    "training_history_mlp.png": "3a6dbf96542db3d99347f5de0f10420d270a5fabce488be25d4207443799f97d"
+  }
+}

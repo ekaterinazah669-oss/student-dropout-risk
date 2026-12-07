@@ -1,0 +1,16 @@
+{
+  "version": "2.0.0",
+  "date": "2026-12-04",
+  "core_unit_tests_passed": 33,
+  "gui_integration_checks_passed": 28,
+  "gui_window_tested": true,
+  "network_download_tested": true,
+  "notebook_code_cells_executed": 12,
+  "notebook_errors": 0,
+  "notebook_environment": "local Jupyter, Python 3.12.16, CPU",
+  "colab_executed": false,
+  "retraining_max_metric_difference": 0,
+  "application_logical_lines_without_tests_or_measurement_utility": 2093,
+  "run_directory": "run-20261204T151612Z-9d4573",
+  "selected_model": "onehot_mlp"
+}

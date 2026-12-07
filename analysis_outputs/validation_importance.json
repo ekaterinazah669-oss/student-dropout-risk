@@ -1,0 +1,188 @@
+{
+  "baseline_macro_f1": 0.7182865443735009,
+  "repeats": 3,
+  "seed": 42,
+  "rows": [
+    {
+      "feature": "Curricular units 2nd sem (approved)",
+      "macro_f1_decrease": 0.16129542995134802,
+      "std": 0.02058860413078918
+    },
+    {
+      "feature": "Curricular units 1st sem (approved)",
+      "macro_f1_decrease": 0.09067633284866099,
+      "std": 0.01706065260091431
+    },
+    {
+      "feature": "Curricular units 2nd sem (grade)",
+      "macro_f1_decrease": 0.05025205392637958,
+      "std": 0.006593613863259372
+    },
+    {
+      "feature": "Tuition fees up to date",
+      "macro_f1_decrease": 0.04341044209718455,
+      "std": 0.006426833671548711
+    },
+    {
+      "feature": "Course",
+      "macro_f1_decrease": 0.033481310254245576,
+      "std": 0.006080062368021857
+    },
+    {
+      "feature": "Unemployment rate",
+      "macro_f1_decrease": 0.01472739351447964,
+      "std": 0.004576300851164331
+    },
+    {
+      "feature": "Curricular units 2nd sem (enrolled)",
+      "macro_f1_decrease": 0.01361127393880209,
+      "std": 0.0039232883896378554
+    },
+    {
+      "feature": "Curricular units 2nd sem (evaluations)",
+      "macro_f1_decrease": 0.012934980865674314,
+      "std": 0.011693309249005149
+    },
+    {
+      "feature": "Curricular units 2nd sem (credited)",
+      "macro_f1_decrease": 0.010412441158275887,
+      "std": 0.005585420116821256
+    },
+    {
+      "feature": "Father's qualification",
+      "macro_f1_decrease": 0.009597407293193435,
+      "std": 0.005685203398952055
+    },
+    {
+      "feature": "Curricular units 1st sem (evaluations)",
+      "macro_f1_decrease": 0.008218853106707854,
+      "std": 0.007286606863944537
+    },
+    {
+      "feature": "Curricular units 1st sem (enrolled)",
+      "macro_f1_decrease": 0.007927712670727486,
+      "std": 0.009662790504565371
+    },
+    {
+      "feature": "Admission grade",
+      "macro_f1_decrease": 0.007044787887580191,
+      "std": 0.0028584518253640017
+    },
+    {
+      "feature": "Mother's occupation",
+      "macro_f1_decrease": 0.0065933311311126746,
+      "std": 0.0038038004304921927
+    },
+    {
+      "feature": "Scholarship holder",
+      "macro_f1_decrease": 0.006351535179987063,
+      "std": 0.004377971831203615
+    },
+    {
+      "feature": "Age at enrollment",
+      "macro_f1_decrease": 0.005736471624256241,
+      "std": 0.005483764884099518
+    },
+    {
+      "feature": "Curricular units 1st sem (credited)",
+      "macro_f1_decrease": 0.004149516399751252,
+      "std": 0.003904107488250471
+    },
+    {
+      "feature": "Inflation rate",
+      "macro_f1_decrease": 0.0038431889926454263,
+      "std": 0.001759787946653591
+    },
+    {
+      "feature": "Curricular units 1st sem (without evaluations)",
+      "macro_f1_decrease": 0.0036417649879019556,
+      "std": 0.0037048078970929495
+    },
+    {
+      "feature": "Gender",
+      "macro_f1_decrease": 0.0028466298974257898,
+      "std": 0.003655167183544965
+    },
+    {
+      "feature": "Previous qualification",
+      "macro_f1_decrease": 0.002778138468975233,
+      "std": 0.005483335998942179
+    },
+    {
+      "feature": "Curricular units 1st sem (grade)",
+      "macro_f1_decrease": 0.0021405049264913156,
+      "std": 0.006221085368800084
+    },
+    {
+      "feature": "Debtor",
+      "macro_f1_decrease": 0.0018612564971187313,
+      "std": 0.0016374202252181916
+    },
+    {
+      "feature": "Previous qualification (grade)",
+      "macro_f1_decrease": 0.0018035825909126595,
+      "std": 0.008909251678063633
+    },
+    {
+      "feature": "International",
+      "macro_f1_decrease": 0.0010222078966184804,
+      "std": 0.0009068576572977146
+    },
+    {
+      "feature": "Daytime/evening attendance",
+      "macro_f1_decrease": 0.0008161137518452414,
+      "std": 0.0018506676570852537
+    },
+    {
+      "feature": "Educational special needs",
+      "macro_f1_decrease": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "Curricular units 2nd sem (without evaluations)",
+      "macro_f1_decrease": -0.00011942151796584533,
+      "std": 0.0009916359479358447
+    },
+    {
+      "feature": "Application order",
+      "macro_f1_decrease": -0.00031144756792752154,
+      "std": 0.006411373436990424
+    },
+    {
+      "feature": "Mother's qualification",
+      "macro_f1_decrease": -0.0006210362671332051,
+      "std": 0.004649030586813803
+    },
+    {
+      "feature": "GDP",
+      "macro_f1_decrease": -0.0013586146464461175,
+      "std": 0.0026317344316734237
+    },
+    {
+      "feature": "Marital status",
+      "macro_f1_decrease": -0.0014921591625315367,
+      "std": 0.00258893054137312
+    },
+    {
+      "feature": "Displaced",
+      "macro_f1_decrease": -0.004722160491003713,
+      "std": 0.0018719860938191783
+    },
+    {
+      "feature": "Application mode",
+      "macro_f1_decrease": -0.004774618846273689,
+      "std": 0.009165495759079162
+    },
+    {
+      "feature": "Father's occupation",
+      "macro_f1_decrease": -0.005104725641761454,
+      "std": 0.009295922621623752
+    },
+    {
+      "feature": "Nacionality",
+      "macro_f1_decrease": -0.005670696764171461,
+      "std": 0.003838103271160311
+    }
+  ],
+  "scope": "Важность для данной модели и выборки, а не причинный эффект. Коррелирующие поля могут заменять друг друга."
+}

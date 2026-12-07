@@ -1,0 +1,266 @@
+{
+  "method": "Python logical NEWLINE tokens excluding comments, docstrings, empty and punctuation-only statements; JSON/Markdown are not counted",
+  "python_files": [
+    {
+      "path": "analyze.py",
+      "category": "application",
+      "physical_lines": 64,
+      "logical_lines": 43
+    },
+    {
+      "path": "code_metrics.py",
+      "category": "measurement_utility",
+      "physical_lines": 106,
+      "logical_lines": 65
+    },
+    {
+      "path": "execute_notebook.py",
+      "category": "application",
+      "physical_lines": 61,
+      "logical_lines": 36
+    },
+    {
+      "path": "main.py",
+      "category": "application",
+      "physical_lines": 9,
+      "logical_lines": 5
+    },
+    {
+      "path": "predict.py",
+      "category": "application",
+      "physical_lines": 43,
+      "logical_lines": 33
+    },
+    {
+      "path": "student_risk/__init__.py",
+      "category": "application",
+      "physical_lines": 3,
+      "logical_lines": 1
+    },
+    {
+      "path": "student_risk/analysis.py",
+      "category": "application",
+      "physical_lines": 208,
+      "logical_lines": 117
+    },
+    {
+      "path": "student_risk/config.py",
+      "category": "application",
+      "physical_lines": 128,
+      "logical_lines": 45
+    },
+    {
+      "path": "student_risk/data.py",
+      "category": "application",
+      "physical_lines": 269,
+      "logical_lines": 193
+    },
+    {
+      "path": "student_risk/experiment.py",
+      "category": "application",
+      "physical_lines": 291,
+      "logical_lines": 123
+    },
+    {
+      "path": "student_risk/gui.py",
+      "category": "application",
+      "physical_lines": 727,
+      "logical_lines": 439
+    },
+    {
+      "path": "student_risk/jobs.py",
+      "category": "application",
+      "physical_lines": 71,
+      "logical_lines": 56
+    },
+    {
+      "path": "student_risk/metrics.py",
+      "category": "application",
+      "physical_lines": 82,
+      "logical_lines": 51
+    },
+    {
+      "path": "student_risk/model.py",
+      "category": "application",
+      "physical_lines": 134,
+      "logical_lines": 83
+    },
+    {
+      "path": "student_risk/network.py",
+      "category": "application",
+      "physical_lines": 183,
+      "logical_lines": 126
+    },
+    {
+      "path": "student_risk/plotting.py",
+      "category": "application",
+      "physical_lines": 86,
+      "logical_lines": 60
+    },
+    {
+      "path": "student_risk/preprocessing.py",
+      "category": "application",
+      "physical_lines": 112,
+      "logical_lines": 81
+    },
+    {
+      "path": "student_risk/quality.py",
+      "category": "application",
+      "physical_lines": 145,
+      "logical_lines": 82
+    },
+    {
+      "path": "student_risk/record_editor.py",
+      "category": "application",
+      "physical_lines": 133,
+      "logical_lines": 98
+    },
+    {
+      "path": "student_risk/reporting.py",
+      "category": "application",
+      "physical_lines": 185,
+      "logical_lines": 82
+    },
+    {
+      "path": "student_risk/session.py",
+      "category": "application",
+      "physical_lines": 153,
+      "logical_lines": 108
+    },
+    {
+      "path": "student_risk/splitting.py",
+      "category": "application",
+      "physical_lines": 53,
+      "logical_lines": 44
+    },
+    {
+      "path": "student_risk/storage.py",
+      "category": "application",
+      "physical_lines": 94,
+      "logical_lines": 74
+    },
+    {
+      "path": "student_risk/widgets.py",
+      "category": "application",
+      "physical_lines": 64,
+      "logical_lines": 46
+    },
+    {
+      "path": "tests/gui_smoke.py",
+      "category": "tests",
+      "physical_lines": 309,
+      "logical_lines": 209
+    },
+    {
+      "path": "tests/test_project.py",
+      "category": "tests",
+      "physical_lines": 392,
+      "logical_lines": 326
+    },
+    {
+      "path": "train_model.py",
+      "category": "application",
+      "physical_lines": 67,
+      "logical_lines": 43
+    },
+    {
+      "path": "validate_data.py",
+      "category": "application",
+      "physical_lines": 31,
+      "logical_lines": 24
+    }
+  ],
+  "notebook_cells": [
+    {
+      "path": "student_dropout_analysis.ipynb",
+      "cell": 1,
+      "physical_lines": 47,
+      "logical_lines": 36
+    },
+    {
+      "path": "student_dropout_analysis.ipynb",
+      "cell": 2,
+      "physical_lines": 20,
+      "logical_lines": 17
+    },
+    {
+      "path": "student_dropout_analysis.ipynb",
+      "cell": 4,
+      "physical_lines": 27,
+      "logical_lines": 21
+    },
+    {
+      "path": "student_dropout_analysis.ipynb",
+      "cell": 5,
+      "physical_lines": 17,
+      "logical_lines": 9
+    },
+    {
+      "path": "student_dropout_analysis.ipynb",
+      "cell": 7,
+      "physical_lines": 11,
+      "logical_lines": 8
+    },
+    {
+      "path": "student_dropout_analysis.ipynb",
+      "cell": 9,
+      "physical_lines": 14,
+      "logical_lines": 10
+    },
+    {
+      "path": "student_dropout_analysis.ipynb",
+      "cell": 10,
+      "physical_lines": 32,
+      "logical_lines": 17
+    },
+    {
+      "path": "student_dropout_analysis.ipynb",
+      "cell": 12,
+      "physical_lines": 23,
+      "logical_lines": 18
+    },
+    {
+      "path": "student_dropout_analysis.ipynb",
+      "cell": 13,
+      "physical_lines": 22,
+      "logical_lines": 21
+    },
+    {
+      "path": "student_dropout_analysis.ipynb",
+      "cell": 15,
+      "physical_lines": 20,
+      "logical_lines": 12
+    },
+    {
+      "path": "student_dropout_analysis.ipynb",
+      "cell": 16,
+      "physical_lines": 17,
+      "logical_lines": 9
+    },
+    {
+      "path": "student_dropout_analysis.ipynb",
+      "cell": 18,
+      "physical_lines": 11,
+      "logical_lines": 5
+    }
+  ],
+  "totals": {
+    "application": {
+      "physical_lines": 3396,
+      "logical_lines": 2093
+    },
+    "tests": {
+      "physical_lines": 701,
+      "logical_lines": 535
+    },
+    "measurement_utility": {
+      "physical_lines": 106,
+      "logical_lines": 65
+    },
+    "notebook_code": {
+      "physical_lines": 261,
+      "logical_lines": 183
+    }
+  },
+  "note": "Использование инструмента не подтверждает личное авторство или знание кода; это количественная проверка по объявленному правилу."
+}

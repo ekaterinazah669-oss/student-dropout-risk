@@ -1,0 +1,138 @@
+{
+  "test_kind": "real_Tk_window_programmatic_integration",
+  "manual_ux_review": false,
+  "tcl_patchlevel": "8.6.15",
+  "network_download_tested": true,
+  "checks": [
+    {
+      "scenario": "Окно Tkinter создаётся; есть шесть функциональных вкладок",
+      "passed": true
+    },
+    {
+      "scenario": "Пример загружен из комплекта",
+      "passed": true
+    },
+    {
+      "scenario": "Цикл Tk продолжает исполняться во время открытия",
+      "passed": true
+    },
+    {
+      "scenario": "Прогноз строки выдаёт три нормированные оценки",
+      "passed": true
+    },
+    {
+      "scenario": "В предпросмотре 100 записей",
+      "passed": true
+    },
+    {
+      "scenario": "Загрузка модели numeric_linear",
+      "passed": true
+    },
+    {
+      "scenario": "Загрузка модели numeric_mlp",
+      "passed": true
+    },
+    {
+      "scenario": "Загрузка модели onehot_linear",
+      "passed": true
+    },
+    {
+      "scenario": "Загрузка модели onehot_mlp",
+      "passed": true
+    },
+    {
+      "scenario": "Неверный номер строки даёт обработанное сообщение",
+      "passed": true
+    },
+    {
+      "scenario": "Ручной ввод совпадает с прогнозом CSV",
+      "passed": true
+    },
+    {
+      "scenario": "NaN в ручной форме отклонён",
+      "passed": true
+    },
+    {
+      "scenario": "Ручная форма сохраняет запись без Target",
+      "passed": true
+    },
+    {
+      "scenario": "Ошибочный CSV не меняет ни путь, ни таблицу",
+      "passed": true
+    },
+    {
+      "scenario": "Повреждённая модель не меняет предыдущий выбор",
+      "passed": true
+    },
+    {
+      "scenario": "CSV без Target прогнозируется; оценка требует Target",
+      "passed": true
+    },
+    {
+      "scenario": "Для проверки смены источника открыт другой набор",
+      "passed": true
+    },
+    {
+      "scenario": "Реальное скачивание заменяет путь и данные вместе",
+      "passed": true
+    },
+    {
+      "scenario": "Обучение отменяется без зависания окна",
+      "passed": true
+    },
+    {
+      "scenario": "Отмена не публикует незавершённый эксперимент",
+      "passed": true
+    },
+    {
+      "scenario": "Оконный запуск обучения завершается и загружает модель",
+      "passed": true
+    },
+    {
+      "scenario": "Оценка всего набора отображает метрики",
+      "passed": true
+    },
+    {
+      "scenario": "Метрики экспортируются с явной областью оценки",
+      "passed": true
+    },
+    {
+      "scenario": "Пакетный экспорт содержит все записи",
+      "passed": true
+    },
+    {
+      "scenario": "Оконная диагностика считает интервалы и ошибки",
+      "passed": true
+    },
+    {
+      "scenario": "HTML-отчёт сохраняется из окна",
+      "passed": true
+    },
+    {
+      "scenario": "Не было необработанных исключений обработчиков Tk",
+      "passed": true
+    },
+    {
+      "scenario": "Сброс очищает данные, модель и результаты",
+      "passed": true
+    }
+  ],
+  "checks_passed": 28,
+  "expected_error_messages": [
+    "Введите номер строки от 1 до 4424.",
+    "Пропуск, NaN или бесконечность: строка 1, признак «Course».",
+    "DataError: В данных отсутствуют признаки: Course",
+    "DataError: Файл модели повреждён или имеет неподдерживаемый формат.",
+    "Для обучения и оценки качества нужен столбец Target."
+  ],
+  "callback_errors": [],
+  "seconds": 9.735,
+  "screenshots": [
+    "gui_dataset.png",
+    "gui_initial.png",
+    "gui_manual_entry.png",
+    "gui_model.png",
+    "gui_prediction.png",
+    "gui_training_results.png"
+  ]
+}

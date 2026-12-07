@@ -1,0 +1,2 @@
+# Preserve release bytes so project_manifest.json remains valid after checkout.
+* -text

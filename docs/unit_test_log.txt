@@ -1,0 +1,38 @@
+test_background_job_is_nonblocking_and_cancellable (__main__.ProjectTests.test_background_job_is_nonblocking_and_cancellable) ... ok
+test_binary_and_category_codes_validated (__main__.ProjectTests.test_binary_and_category_codes_validated) ... ok
+test_cancelled_download_preserves_existing_file (__main__.ProjectTests.test_cancelled_download_preserves_existing_file) ... ok
+test_cancelled_experiment_does_not_publish (__main__.ProjectTests.test_cancelled_experiment_does_not_publish) ... ok
+test_complete_experiment_saved_model_matches_json (__main__.ProjectTests.test_complete_experiment_saved_model_matches_json) ... ok
+test_corrupt_and_ambiguous_archives_rejected (__main__.ProjectTests.test_corrupt_and_ambiguous_archives_rejected) ... ok
+test_csv_delimiters_and_bom (__main__.ProjectTests.test_csv_delimiters_and_bom) ... ok
+test_cv_indices_never_include_final_test (__main__.ProjectTests.test_cv_indices_never_include_final_test) ... ok
+test_download_switches_both_path_and_table (__main__.ProjectTests.test_download_switches_both_path_and_table) ... ok
+test_duplicate_header_not_silently_renamed (__main__.ProjectTests.test_duplicate_header_not_silently_renamed) ... ok
+test_empty_data_rejected (__main__.ProjectTests.test_empty_data_rejected) ... ok
+test_evaluate_rejects_unknown_labels_instead_of_zero_accuracy (__main__.ProjectTests.test_evaluate_rejects_unknown_labels_instead_of_zero_accuracy) ... ok
+test_export_contains_one_row_per_record (__main__.ProjectTests.test_export_contains_one_row_per_record) ... ok
+test_failed_load_keeps_path_and_data_together (__main__.ProjectTests.test_failed_load_keeps_path_and_data_together) ... ok
+test_failed_model_load_keeps_previous_model (__main__.ProjectTests.test_failed_model_load_keeps_previous_model) ... ok
+test_folds_cover_population_once (__main__.ProjectTests.test_folds_cover_population_once) ... ok
+test_gradient_matches_finite_difference (__main__.ProjectTests.test_gradient_matches_finite_difference) ... ok
+test_html_report_escapes_user_supplied_names (__main__.ProjectTests.test_html_report_escapes_user_supplied_names) ... ok
+test_metrics_known_confusion_and_bad_probabilities (__main__.ProjectTests.test_metrics_known_confusion_and_bad_probabilities) ... ok
+test_missing_and_nonfinite_features_rejected (__main__.ProjectTests.test_missing_and_nonfinite_features_rejected) ... ok
+test_model_rejects_bad_input_and_corruption (__main__.ProjectTests.test_model_rejects_bad_input_and_corruption) ... ok
+test_model_roundtrip_and_column_order (__main__.ProjectTests.test_model_roundtrip_and_column_order) ... ok
+test_permutation_analysis_uses_model_feature_schema (__main__.ProjectTests.test_permutation_analysis_uses_model_feature_schema) ... ok
+test_predict_without_target (__main__.ProjectTests.test_predict_without_target) ... ok
+test_quality_report_collects_multiple_errors (__main__.ProjectTests.test_quality_report_collects_multiple_errors) ... ok
+test_real_dataset_size_and_classes (__main__.ProjectTests.test_real_dataset_size_and_classes) ... ok
+test_row_bounds_and_stale_result_rejected (__main__.ProjectTests.test_row_bounds_and_stale_result_rejected) ... ok
+test_scaling_uses_training_only (__main__.ProjectTests.test_scaling_uses_training_only) ... ok
+test_softmax_stable (__main__.ProjectTests.test_softmax_stable) ... ok
+test_threshold_counts_and_conditional_intervals (__main__.ProjectTests.test_threshold_counts_and_conditional_intervals) ... ok
+test_train_valid_test_disjoint_and_reproducible (__main__.ProjectTests.test_train_valid_test_disjoint_and_reproducible) ... ok
+test_unknown_categories_and_roundtrip_state (__main__.ProjectTests.test_unknown_categories_and_roundtrip_state) ... ok
+test_unknown_or_missing_target_rejected (__main__.ProjectTests.test_unknown_or_missing_target_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 3.409s
+
+OK
